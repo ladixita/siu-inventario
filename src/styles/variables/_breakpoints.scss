@@ -1,0 +1,45 @@
+// ============================================
+// BREAKPOINTS - Media Queries Responsivos
+// ============================================
+// Define los puntos de quiebre para diseño responsivo
+// Basado en Angular Material y estándares de la industria
+//
+// NOMENCLATURA:
+// - xs: Extra small (móviles pequeños)
+// - sm: Small (móviles grandes / tablets pequeñas)
+// - md: Medium (tablets)
+// - lg: Large (laptops / escritorios pequeños)
+// - xl: Extra large (escritorios grandes)
+// - lt-*: Less than (menor que)
+// - gt-*: Greater than (mayor que)
+//
+// USO: Se utilizan con el mixin media-breakpoint()
+// Ejemplo: @include media-breakpoint(md) { ... }
+
+$siu-breakpoints: (
+  // BREAKPOINTS EXACTOS (rangos específicos)
+  xs: "screen and (max-width: 599px)",           // 0px - 599px: Móviles pequeños
+  sm: "screen and (min-width: 600px) and (max-width: 959px)",  // 600px - 959px: Móviles grandes
+  md: "screen and (min-width: 960px) and (max-width: 1279px)", // 960px - 1279px: Tablets
+  lg: "screen and (min-width: 1280px) and (max-width: 1919px)", // 1280px - 1919px: Laptops
+  xl: "screen and (min-width: 1920px)",          // 1920px+: Escritorios grandes
+  
+  // BREAKPOINTS "MENOR QUE" (para estilos móvil-first)
+  lt-sm: "screen and (max-width: 599px)",        // Menor a 600px (solo xs)
+  lt-md: "screen and (max-width: 959px)",        // Menor a 960px (xs + sm)
+  lt-lg: "screen and (max-width: 1279px)",       // Menor a 1280px (xs + sm + md)
+  lt-xl: "screen and (max-width: 1919px)",       // Menor a 1920px (todo excepto xl)
+  
+  // BREAKPOINTS "MAYOR QUE" (para estilos desktop-first)
+  gt-xs: "screen and (min-width: 600px)",        // Mayor a 600px (sm en adelante)
+  gt-sm: "screen and (min-width: 960px)",        // Mayor a 960px (md en adelante)
+  gt-md: "screen and (min-width: 1280px)",       // Mayor a 1280px (lg en adelante)
+  gt-lg: "screen and (min-width: 1920px)"        // Mayor a 1920px (solo xl)
+) !default;
+
+// VALORES NUMÉRICOS (para cálculos o uso con min-width/max-width manual)
+$breakpoint-xs: 0;
+$breakpoint-sm: 600px;
+$breakpoint-md: 960px;
+$breakpoint-lg: 1280px;
+$breakpoint-xl: 1920px;

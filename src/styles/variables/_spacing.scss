@@ -1,0 +1,55 @@
+// ============================================
+// SPACING - Sistema de Espaciado
+// ============================================
+// Define espacios consistentes para márgenes y padding
+// Basado en sistema de 8px (estándar Material Design)
+//
+// SISTEMA: Múltiplos de 8px (8, 16, 24, 32, etc.)
+// USO: padding: $siu-space-3; // 24px
+
+// ========== ESPACIOS BASE (múltiplos de 8px) ==========
+$siu-space-0: 0;           // 0px - Sin espacio
+$siu-space-1: 8px;         // 8px - Espacio muy pequeño
+$siu-space-2: 16px;        // 16px - Espacio pequeño
+$siu-space-3: 24px;        // 24px - Espacio mediano
+$siu-space-4: 32px;        // 32px - Espacio grande
+$siu-space-5: 40px;        // 40px - Espacio muy grande
+$siu-space-6: 48px;        // 48px - Espacio extra grande
+$siu-space-8: 64px;        // 64px - Espacio jumbo
+
+// ========== ESPACIOS INTERMEDIOS (para casos especiales) ==========
+$siu-space-xs: 4px;        // 4px - Extra pequeño
+$siu-space-sm: 12px;       // 12px - Pequeño intermedio
+$siu-space-lg: 56px;       // 56px - Grande intermedio
+
+// ========== ESPACIOS SEMÁNTICOS (con nombres descriptivos) ==========
+$siu-space-section: $siu-space-6;          // 48px - Separación entre secciones
+$siu-space-component: $siu-space-3;        // 24px - Separación entre componentes
+$siu-space-element: $siu-space-2;          // 16px - Separación entre elementos
+$siu-space-inline: $siu-space-1;           // 8px - Separación inline (botones, badges, etc)
+
+// ========== CONTENEDORES ==========
+$siu-container-padding: $siu-space-3;      // 24px - Padding de contenedores (desktop)
+$siu-container-padding-mobile: $siu-space-2; // 16px - Padding de contenedores (móvil)
+
+// ========== ANCHOS MÁXIMOS DE CONTENEDORES ==========
+$siu-container-max-widths: (
+  sm: 720px,    // Móviles grandes
+  md: 960px,    // Tablets
+  lg: 1280px,   // Laptops
+  xl: 1440px,   // Escritorios grandes
+);
+
+// ========== CSS CUSTOM PROPERTIES ==========
+:root {
+  --siu-space-0: #{$siu-space-0};
+  --siu-space-1: #{$siu-space-1};
+  --siu-space-2: #{$siu-space-2};
+  --siu-space-3: #{$siu-space-3};
+  --siu-space-4: #{$siu-space-4};
+  --siu-space-5: #{$siu-space-5};
+  --siu-space-6: #{$siu-space-6};
+  --siu-space-8: #{$siu-space-8};
+  
+  --siu-container-padding: #{$siu-container-padding};
+}

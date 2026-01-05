@@ -1,0 +1,48 @@
+// ============================================
+// BREAKPOINT MIXIN
+// ============================================
+// Mixin para aplicar estilos dentro de media queries de forma sencilla
+//
+// USO:
+// @include media-breakpoint(xs) {
+//   font-size: 14px; // Se aplica solo en móviles pequeños
+// }
+//
+// @include media-breakpoint(gt-sm) {
+//   padding: 24px; // Se aplica en tablets y superiores
+// }
+
+@use 'sass:map';
+@use '../variables/breakpoints' as *;
+
+/// Aplica estilos dentro del media query especificado
+/// @param {String} $breakpoint-name - Nombre del breakpoint (xs, sm, md, lg, xl, lt-*, gt-*)
+/// @content - Estilos CSS que se aplicarán dentro del media query
+@mixin media-breakpoint($breakpoint-name) {
+  $media-query: map.get($siu-breakpoints, $breakpoint-name);
+
+  @if $media-query == null {
+    @warn "⚠️ Breakpoint `#{$breakpoint-name}` no existe en $siu-breakpoints. Revisa tu código.";
+    @content; // Ejecuta el contenido sin media query para evitar errores
+  } @else {
+    @media #{$media-query} {
+      @content;
+    }
+  }
+}
+
+/// Mixin alternativo: aplica estilos desde un breakpoint hacia arriba
+/// @param {String} $breakpoint - sm, md, lg o xl
+@mixin from($breakpoint) {
+  @include media-breakpoint(gt-#{$breakpoint}) {
+    @content;
+  }
+}
+
+/// Mixin alternativo: aplica estilos hasta un breakpoint
+/// @param {String} $breakpoint - sm, md, lg o xl
+@mixin until($breakpoint) {
+  @include media-breakpoint(lt-#{$breakpoint}) {
+    @content;
+  }
+}

@@ -1,0 +1,91 @@
+// ============================================
+// COLORS - Paleta de Colores
+// ============================================
+// Define todos los colores de tu aplicación
+// IMPORTANTE: Ajusta estos colores según tu diseño de Figma
+//
+// ESTRUCTURA:
+// 1. Colores base (sacados de Figma)
+// 2. Colores semánticos (success, error, warning, info)
+// 3. Colores de texto y fondos
+//
+// USO: color: var(--siu-primary); o color: $siu-primary;
+
+// ========== COLORES PRIMARIOS (cambiar según tu brand) ==========
+$siu-primary: #1976d2;           // Color principal de la marca
+$siu-primary-light: #42a5f5;     // Variante clara
+$siu-primary-dark: #1565c0;      // Variante oscura
+
+$siu-secondary: #dc004e;         // Color secundario
+$siu-secondary-light: #ff5983;   // Variante clara
+$siu-secondary-dark: #9a0036;    // Variante oscura
+
+// ========== COLORES SEMÁNTICOS ==========
+$siu-success: #4caf50;           // Verde para éxito, confirmación
+$siu-success-light: #81c784;
+$siu-success-dark: #388e3c;
+
+$siu-error: #f44336;             // Rojo para errores, alertas
+$siu-error-light: #e57373;
+$siu-error-dark: #d32f2f;
+
+$siu-warning: #ff9800;           // Naranja para advertencias
+$siu-warning-light: #ffb74d;
+$siu-warning-dark: #f57c00;
+
+$siu-info: #2196f3;              // Azul para información
+$siu-info-light: #64b5f6;
+$siu-info-dark: #1976d2;
+
+// ========== COLORES NEUTRALES (grises) ==========
+$siu-grey-50: #fafafa;
+$siu-grey-100: #f5f5f5;
+$siu-grey-200: #eeeeee;
+$siu-grey-300: #e0e0e0;
+$siu-grey-400: #bdbdbd;
+$siu-grey-500: #9e9e9e;
+$siu-grey-600: #757575;
+$siu-grey-700: #616161;
+$siu-grey-800: #424242;
+$siu-grey-900: #212121;
+
+// ========== COLORES DE TEXTO ==========
+$siu-text-primary: rgba(0, 0, 0, 0.87);      // Texto principal
+$siu-text-secondary: rgba(0, 0, 0, 0.60);    // Texto secundario
+$siu-text-disabled: rgba(0, 0, 0, 0.38);     // Texto deshabilitado
+$siu-text-hint: rgba(0, 0, 0, 0.38);         // Texto de ayuda/hint
+
+// ========== FONDOS ==========
+$siu-background: #fafafa;                     // Fondo principal de la app
+$siu-surface: #ffffff;                        // Fondo de tarjetas, modales
+$siu-surface-hover: #f5f5f5;                  // Fondo al hacer hover
+
+// ========== BORDES Y DIVISORES ==========
+$siu-divider: rgba(0, 0, 0, 0.12);           // Color de líneas divisoras
+$siu-border: #e0e0e0;                        // Color de bordes
+
+// ========== CSS CUSTOM PROPERTIES (para uso en componentes) ==========
+// Permiten cambios dinámicos (ej: tema oscuro)
+:root {
+  --siu-primary: #{$siu-primary};
+  --siu-primary-light: #{$siu-primary-light};
+  --siu-primary-dark: #{$siu-primary-dark};
+  
+  --siu-secondary: #{$siu-secondary};
+  
+  --siu-success: #{$siu-success};
+  --siu-error: #{$siu-error};
+  --siu-warning: #{$siu-warning};
+  --siu-info: #{$siu-info};
+  
+  --siu-text-primary: #{$siu-text-primary};
+  --siu-text-secondary: #{$siu-text-secondary};
+  --siu-text-disabled: #{$siu-text-disabled};
+  
+  --siu-background: #{$siu-background};
+  --siu-surface: #{$siu-surface};
+  --siu-surface-hover: #{$siu-surface-hover};
+  
+  --siu-divider: #{$siu-divider};
+  --siu-border: #{$siu-border};
+}

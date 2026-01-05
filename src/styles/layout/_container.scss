@@ -1,0 +1,66 @@
+// ============================================
+// CONTAINER - Contenedor Principal Responsivo
+// ============================================
+// Contenedor que se adapta a diferentes tamaños de pantalla
+// Centra el contenido y aplica padding responsivo
+//
+// USO: <div class="siu-container">...</div>
+
+@use 'sass:map';
+@use '../mixins/breakpoints.mixin' as bp;
+@use '../variables/breakpoints' as *;
+@use '../variables/spacing' as *;
+
+.siu-container {
+  position: relative;
+  width: 100%;
+  margin-inline: auto;  // Centra el contenedor horizontalmente
+  padding-inline: $siu-container-padding;
+  padding-block: 0;
+
+  // MÓVILES PEQUEÑOS (xs: 0-599px)
+  @include bp.media-breakpoint(xs) {
+    max-width: 100%;
+    padding-inline: $siu-container-padding-mobile; // 16px en móviles
+  }
+
+  // MÓVILES GRANDES (sm: 600px-959px)
+  @include bp.media-breakpoint(sm) {
+    max-width: map.get($siu-container-max-widths, sm); // 720px
+    padding-inline: $siu-container-padding-mobile;
+  }
+
+  // TABLETS (md: 960px-1279px)
+  @include bp.media-breakpoint(md) {
+    max-width: map.get($siu-container-max-widths, md); // 960px
+    padding-inline: $siu-container-padding; // 24px
+  }
+
+  // LAPTOPS (lg: 1280px-1919px)
+  @include bp.media-breakpoint(lg) {
+    max-width: map.get($siu-container-max-widths, lg); // 1280px
+  }
+
+  // ESCRITORIOS GRANDES (xl: 1920px+)
+  @include bp.media-breakpoint(xl) {
+    max-width: map.get($siu-container-max-widths, xl); // 1440px
+  }
+}
+
+// Variante: Contenedor fluido (sin ancho máximo)
+.siu-container-fluid {
+  position: relative;
+  width: 100%;
+  padding-inline: $siu-container-padding;
+  padding-block: 0;
+
+  @include bp.media-breakpoint(lt-md) {
+    padding-inline: $siu-container-padding-mobile;
+  }
+}
+
+// Variante: Contenedor sin padding (para contenido de borde a borde)
+.siu-container-no-padding {
+  padding-inline: 0;
+  padding-block: 0;
+}

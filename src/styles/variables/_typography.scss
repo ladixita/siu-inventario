@@ -1,0 +1,99 @@
+// ============================================
+// TYPOGRAPHY - Sistema de Tipografía
+// ============================================
+// Define fuentes, tamaños y pesos tipográficos
+// IMPORTANTE: Ajusta según las fuentes de tu proyecto Figma
+//
+// ESTRUCTURA:
+// 1. Familias de fuentes
+// 2. Pesos de fuente
+// 3. Tamaños de fuente
+// 4. Alturas de línea
+
+// ========== FAMILIAS DE FUENTES ==========
+// Ajusta estas fuentes según tu diseño de Figma
+$siu-font-family-primary: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+$siu-font-family-secondary: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+$siu-font-family-monospace: 'Fira Code', 'Consolas', 'Monaco', 'Courier New', monospace;
+
+// ========== PESOS DE FUENTE ==========
+$siu-font-weight-light: 300;
+$siu-font-weight-regular: 400;
+$siu-font-weight-medium: 500;
+$siu-font-weight-semibold: 600;
+$siu-font-weight-bold: 700;
+
+// ========== TAMAÑOS DE FUENTE ==========
+// Sistema escalable basado en Material Design
+$siu-font-size-xs: 12px;       // Texto muy pequeño (labels, captions)
+$siu-font-size-sm: 14px;       // Texto pequeño (body secundario)
+$siu-font-size-base: 16px;     // Texto base (body principal)
+$siu-font-size-lg: 18px;       // Texto grande (subtítulos)
+$siu-font-size-xl: 20px;       // Texto extra grande
+
+// Títulos
+$siu-font-size-h1: 32px;       // Título principal
+$siu-font-size-h2: 28px;       // Título secundario
+$siu-font-size-h3: 24px;       // Título terciario
+$siu-font-size-h4: 20px;       // Subtítulo grande
+$siu-font-size-h5: 18px;       // Subtítulo mediano
+$siu-font-size-h6: 16px;       // Subtítulo pequeño
+
+// ========== ALTURA DE LÍNEA (LINE HEIGHT) ==========
+$siu-line-height-tight: 1.2;   // Para títulos
+$siu-line-height-normal: 1.5;  // Para texto general
+$siu-line-height-relaxed: 1.75; // Para párrafos largos
+
+// ========== ESPACIADO ENTRE LETRAS (LETTER SPACING) ==========
+$siu-letter-spacing-tight: -0.02em;
+$siu-letter-spacing-normal: 0;
+$siu-letter-spacing-wide: 0.02em;
+
+// ========== CONFIGURACIONES PREDEFINIDAS ==========
+// Mixins para aplicar estilos tipográficos completos
+@mixin siu-typography-h1 {
+  font-family: $siu-font-family-primary;
+  font-size: $siu-font-size-h1;
+  font-weight: $siu-font-weight-bold;
+  line-height: $siu-line-height-tight;
+  letter-spacing: $siu-letter-spacing-tight;
+}
+
+@mixin siu-typography-h2 {
+  font-family: $siu-font-family-primary;
+  font-size: $siu-font-size-h2;
+  font-weight: $siu-font-weight-bold;
+  line-height: $siu-line-height-tight;
+}
+
+@mixin siu-typography-h3 {
+  font-family: $siu-font-family-primary;
+  font-size: $siu-font-size-h3;
+  font-weight: $siu-font-weight-semibold;
+  line-height: $siu-line-height-tight;
+}
+
+@mixin siu-typography-body {
+  font-family: $siu-font-family-primary;
+  font-size: $siu-font-size-base;
+  font-weight: $siu-font-weight-regular;
+  line-height: $siu-line-height-normal;
+}
+
+@mixin siu-typography-caption {
+  font-family: $siu-font-family-primary;
+  font-size: $siu-font-size-xs;
+  font-weight: $siu-font-weight-regular;
+  line-height: $siu-line-height-normal;
+}
+
+// ========== CSS CUSTOM PROPERTIES ==========
+:root {
+  --siu-font-family-primary: #{$siu-font-family-primary};
+  --siu-font-family-secondary: #{$siu-font-family-secondary};
+  --siu-font-family-monospace: #{$siu-font-family-monospace};
+  
+  --siu-font-size-base: #{$siu-font-size-base};
+  --siu-font-size-sm: #{$siu-font-size-sm};
+  --siu-font-size-lg: #{$siu-font-size-lg};
+}

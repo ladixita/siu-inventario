@@ -1,0 +1,49 @@
+// ============================================
+// STYLES INDEX - Punto de entrada principal
+// ============================================
+// Este archivo se importa desde styles.scss
+// Organiza y carga todos los estilos en el orden correcto
+//
+// ORDEN DE IMPORTACIÓN:
+// 1. Variables (deben cargarse primero)
+// 2. Mixins (dependen de variables)
+// 3. Base (reset, globales)
+// 4. Layout (contenedores, grillas)
+// 5. Components (botones, cards, etc.)
+// 6. Utilities (clases utilitarias)
+
+// ========== 1. VARIABLES ==========
+// Se cargan primero porque otros archivos las necesitan
+@forward './variables/breakpoints';
+@forward './variables/colors';
+@forward './variables/spacing';
+@forward './variables/typography';
+
+// ========== 2. MIXINS ==========
+// Funciones reutilizables que usan las variables
+@forward './mixins/breakpoints.mixin';
+
+// ========== 3. BASE ==========
+// Estilos base y reset CSS (descomentar cuando crees estos archivos)
+// @forward './base/reset';
+// @forward './base/global';
+
+// ========== 4. LAYOUT ==========
+// Layouts y estructuras principales
+@forward './layout/container';
+@forward './layout/grid';
+// @forward './layout/header'; // Crear después según tu diseño
+
+// ========== 5. COMPONENTS ==========
+// Componentes reutilizables (crear según necesites)
+// @forward './components/buttons';
+// @forward './components/cards';
+// @forward './components/forms';
+// @forward './components/tables';
+// @forward './components/modals';
+
+// ========== 6. UTILITIES ==========
+// Clases utilitarias (crear según necesites)
+// @forward './utilities/spacing';
+// @forward './utilities/text';
+// @forward './utilities/display';

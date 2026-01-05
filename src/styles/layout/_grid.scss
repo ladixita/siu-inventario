@@ -1,0 +1,82 @@
+// ============================================
+// GRID - Sistema de Grilla Responsivo
+// ============================================
+// Sistema de grillas flexible usando CSS Grid
+//
+// USO:
+// <div class="siu-grid">
+//   <div class="siu-col-12 siu-col-md-6 siu-col-lg-4">...</div>
+// </div>
+
+@use '../mixins/breakpoints.mixin' as bp;
+@use '../variables/spacing' as *;
+
+// Contenedor de grilla (12 columnas)
+.siu-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: $siu-space-3; // 24px entre columnas
+  width: 100%;
+
+  // Variantes de gap
+  &.siu-grid-gap-sm {
+    gap: $siu-space-2; // 16px
+  }
+
+  &.siu-grid-gap-lg {
+    gap: $siu-space-4; // 32px
+  }
+
+  &.siu-grid-gap-none {
+    gap: 0;
+  }
+}
+
+// Clases de columnas BASE (móvil-first: aplica a todos los tamaños)
+@for $i from 1 through 12 {
+  .siu-col-#{$i} {
+    grid-column: span $i;
+  }
+}
+
+// Clases de columnas para MÓVILES GRANDES (sm: 600px+)
+@include bp.media-breakpoint(gt-xs) {
+  @for $i from 1 through 12 {
+    .siu-col-sm-#{$i} {
+      grid-column: span $i;
+    }
+  }
+}
+
+// Clases de columnas para TABLETS (md: 960px+)
+@include bp.media-breakpoint(gt-sm) {
+  @for $i from 1 through 12 {
+    .siu-col-md-#{$i} {
+      grid-column: span $i;
+    }
+  }
+}
+
+// Clases de columnas para LAPTOPS (lg: 1280px+)
+@include bp.media-breakpoint(gt-md) {
+  @for $i from 1 through 12 {
+    .siu-col-lg-#{$i} {
+      grid-column: span $i;
+    }
+  }
+}
+
+// Clases de columnas para ESCRITORIOS GRANDES (xl: 1920px+)
+@include bp.media-breakpoint(gt-lg) {
+  @for $i from 1 through 12 {
+    .siu-col-xl-#{$i} {
+      grid-column: span $i;
+    }
+  }
+}
+
+// EJEMPLO DE USO:
+// <div class="siu-grid">
+//   <!-- Esta columna ocupa 12/12 en móvil, 6/12 en tablet, 4/12 en laptop -->
+//   <div class="siu-col-12 siu-col-md-6 siu-col-lg-4">Contenido</div>
+// </div>
