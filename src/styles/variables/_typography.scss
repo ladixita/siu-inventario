@@ -12,7 +12,7 @@
 
 // ========== FAMILIAS DE FUENTES ==========
 // Ajusta estas fuentes según tu diseño de Figma
-$siu-font-family-primary: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+$siu-font-family-primary: 'Lato', 'Inter', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 $siu-font-family-secondary: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 $siu-font-family-monospace: 'Fira Code', 'Consolas', 'Monaco', 'Courier New', monospace;
 
@@ -25,23 +25,23 @@ $siu-font-weight-bold: 700;
 
 // ========== TAMAÑOS DE FUENTE ==========
 // Sistema escalable basado en Material Design
-$siu-font-size-xs: 12px;       // Texto muy pequeño (labels, captions)
-$siu-font-size-sm: 14px;       // Texto pequeño (body secundario)
-$siu-font-size-base: 16px;     // Texto base (body principal)
-$siu-font-size-lg: 18px;       // Texto grande (subtítulos)
-$siu-font-size-xl: 20px;       // Texto extra grande
+$siu-font-size-xs: 12px; // Texto muy pequeño (labels, captions)
+$siu-font-size-sm: 14px; // Texto pequeño (body secundario)
+$siu-font-size-base: 16px; // Texto base (body principal)
+$siu-font-size-lg: 18px; // Texto grande (subtítulos)
+$siu-font-size-xl: 20px; // Texto extra grande
 
 // Títulos
-$siu-font-size-h1: 32px;       // Título principal
-$siu-font-size-h2: 28px;       // Título secundario
-$siu-font-size-h3: 24px;       // Título terciario
-$siu-font-size-h4: 20px;       // Subtítulo grande
-$siu-font-size-h5: 18px;       // Subtítulo mediano
-$siu-font-size-h6: 16px;       // Subtítulo pequeño
+$siu-font-size-h1: 32px; // Título principal
+$siu-font-size-h2: 28px; // Título secundario
+$siu-font-size-h3: 24px; // Título terciario
+$siu-font-size-h4: 20px; // Subtítulo grande
+$siu-font-size-h5: 18px; // Subtítulo mediano
+$siu-font-size-h6: 16px; // Subtítulo pequeño
 
 // ========== ALTURA DE LÍNEA (LINE HEIGHT) ==========
-$siu-line-height-tight: 1.2;   // Para títulos
-$siu-line-height-normal: 1.5;  // Para texto general
+$siu-line-height-tight: 1.2; // Para títulos
+$siu-line-height-normal: 1.5; // Para texto general
 $siu-line-height-relaxed: 1.75; // Para párrafos largos
 
 // ========== ESPACIADO ENTRE LETRAS (LETTER SPACING) ==========
@@ -92,7 +92,7 @@ $siu-letter-spacing-wide: 0.02em;
   --siu-font-family-primary: #{$siu-font-family-primary};
   --siu-font-family-secondary: #{$siu-font-family-secondary};
   --siu-font-family-monospace: #{$siu-font-family-monospace};
-  
+
   --siu-font-size-base: #{$siu-font-size-base};
   --siu-font-size-sm: #{$siu-font-size-sm};
   --siu-font-size-lg: #{$siu-font-size-lg};
